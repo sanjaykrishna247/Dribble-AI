@@ -1,0 +1,51 @@
+# ─── Python ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ─── Virtual Environment ─────────────────────────
+backend/venv/
+venv/
+.venv/
+env/
+
+# ─── Environment Variables (SECRETS!) ────────────
+.env
+backend/.env
+
+# ─── Database Files ──────────────────────────────
+*.db
+*.sqlite3
+
+# ─── ML Model Artifacts ─────────────────────────
+backend/ml/models/*.pkl
+
+# ─── Node.js / Frontend ─────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# ─── IDE / Editor ────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Logs & Temp ─────────────────────────────────
+*.log
+*.tmp
+*.bak
+
+# ─── Docker ──────────────────────────────────────
+docker-compose.override.yml
+
+# ─── OS Generated ───────────────────────────────
+Desktop.ini
+ehthumbs.db
